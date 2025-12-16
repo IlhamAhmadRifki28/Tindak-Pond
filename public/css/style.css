@@ -1,0 +1,70 @@
+html,
+body {
+  height: 100%;
+}
+
+.form-signin .form-floating:focus-within {
+  z-index: 2;
+}
+
+.form-signin input[type="email"] {
+  margin-bottom: -1px;
+  border-bottom-right-radius: 0;
+  border-bottom-left-radius: 0;
+}
+
+.form-signin input[type="password"] {
+  margin-bottom: 10px;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
+
+.form-registration input{
+    border-radius: 0;
+    margin-bottom: -1px;
+}
+
+.custom-dropdown-position {
+    position: absolute !important;
+    top: 55px !important;      /* Jarak dari navbar */
+    right: 0 !important;       /* Biar muncul di kanan */
+    z-index: 2000 !important;  /* Biar muncul di atas elemen lain */
+}
+
+/* NAVBAR HEIGHT FIX */
+.navbar {
+    height: 70px;
+}
+
+/* SIDEBAR PERMANEN */
+.sidebar {
+    width: 240px;
+    height: calc(100vh - 56px); /* full tinggi tapi tidak nabrak navbar */
+    background-color: #212529;
+    position: fixed;
+    top: 56px; /* tepat di bawah navbar */
+    left: 0;
+    padding-top: 1rem;
+    overflow-y: auto;
+    border-right: 1px solid #343a40;
+}
+
+/* LINK SIDEBAR */
+.sidebar .nav-link {
+    color: #f8f9fa;
+    padding: 10px 20px;
+    font-size: 15px;
+}
+
+.sidebar .nav-link.active {
+    background-color: #0d6efd;
+    color: white;
+    border-radius: 6px;
+}
+
+/* KONTEN UTAMA */
+.content {
+    margin-top: 20px !important; /* agar turun sejajar navbar */
+    margin-left: 100px !important; /* geser supaya tidak ketimpa sidebar */
+    padding: 30px;
+}
